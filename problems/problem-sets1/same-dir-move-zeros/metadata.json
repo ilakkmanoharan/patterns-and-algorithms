@@ -1,0 +1,1 @@
+{"id":"same-dir-move-zeros","title":"Move Zeros to End","difficulty":"Easy","category":["Two Pointers"],"tags":["same-direction-pointers","read-write-pointer"],"cognitive_focus":"Logic","resource_limits":{"time_ms":1000,"memory_mb":256},"solution_language":"python"}
